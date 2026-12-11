@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "my-vtuber-gothic",
+  "order": 1,
+  "accent": "#B9214F",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.04,
+      "offsetY": 3
+    }
+  },
+  "license": "All Rights Reserved",
+  "i18n": {
+    "en": {
+      "name": "My VTuber Gothic",
+      "studioTitle": "My VTuber Gothic Studio",
+      "tagline": "Gothic Live2D avatar",
+      "featureHint": "View tracking and expressions",
+      "keywords": "gothic vtuber"
+    },
+    "zh-CN": {
+      "name": "My VTuber Gothic",
+      "studioTitle": "My VTuber Gothic Studio",
+      "tagline": "Gothic Live2D avatar",
+      "featureHint": "View tracking and expressions",
+      "keywords": "gothic vtuber"
+    }
+  }
+}

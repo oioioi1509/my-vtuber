@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "name": {
+    "en": "My VTuber"
+  },
+  "description": "Personal VTuber character pack",
+  "license": "All Rights Reserved",
+  "characters": [
+    {
+      "id": "my-vtuber-gothic",
+      "pack": "characters/my-vtuber-gothic/pack.json"
+    },
+    {
+      "id": "my-vtuber",
+      "pack": "characters/my-vtuber/pack.json"
+    }
+  ]
+}

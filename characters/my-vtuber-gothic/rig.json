@@ -1,0 +1,201 @@
+{
+  "schema": 2,
+  "modelName": "My VTuber Gothic",
+  "version": "1.0.0",
+  "canvasWidth": 1086,
+  "canvasHeight": 1448,
+  "headPivot": [
+    552,
+    493
+  ],
+  "neckPivot": [
+    551,
+    572
+  ],
+  "eyeLCenter": [
+    620,
+    329
+  ],
+  "eyeRCenter": [
+    480,
+    330
+  ],
+  "mouthCenter": [
+    553,
+    452
+  ],
+  "bust": false,
+  "parts": [
+    {
+      "id": "body_inner",
+      "name": "body inner",
+      "group": "body",
+      "zIndex": 0,
+      "pivot": [
+        551,
+        572
+      ],
+      "meshCols": 22,
+      "meshRows": 24,
+      "src": "parts/body_inner.png",
+      "bounds": {
+        "x": 0,
+        "y": 373,
+        "w": 1086,
+        "h": 1075
+      }
+    },
+    {
+      "id": "face_base",
+      "name": "face base",
+      "group": "head",
+      "zIndex": 1,
+      "pivot": [
+        552,
+        493
+      ],
+      "meshCols": 21,
+      "meshRows": 22,
+      "src": "parts/face_base.png",
+      "bounds": {
+        "x": 158,
+        "y": 178,
+        "w": 895,
+        "h": 369
+      }
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "eye R sclera",
+      "group": "face",
+      "zIndex": 2,
+      "pivot": [
+        480,
+        330
+      ],
+      "meshCols": 14,
+      "meshRows": 8,
+      "src": "parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 415,
+        "y": 306,
+        "w": 122,
+        "h": 49
+      }
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "eye R closed",
+      "group": "face",
+      "zIndex": 3,
+      "pivot": [
+        480,
+        330
+      ],
+      "meshCols": 14,
+      "meshRows": 7,
+      "src": "parts/eye_R_closed.png",
+      "bounds": {
+        "x": 411,
+        "y": 309,
+        "w": 127,
+        "h": 53
+      }
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "eye L sclera",
+      "group": "face",
+      "zIndex": 4,
+      "pivot": [
+        620,
+        329
+      ],
+      "meshCols": 14,
+      "meshRows": 8,
+      "src": "parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 571,
+        "y": 304,
+        "w": 115,
+        "h": 51
+      }
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "eye L closed",
+      "group": "face",
+      "zIndex": 5,
+      "pivot": [
+        620,
+        329
+      ],
+      "meshCols": 14,
+      "meshRows": 7,
+      "src": "parts/eye_L_closed.png",
+      "bounds": {
+        "x": 569,
+        "y": 307,
+        "w": 120,
+        "h": 53
+      }
+    },
+    {
+      "id": "mouth_closed",
+      "name": "mouth closed",
+      "group": "face",
+      "zIndex": 6,
+      "pivot": [
+        553,
+        452
+      ],
+      "meshCols": 16,
+      "meshRows": 8,
+      "src": "parts/mouth_closed.png",
+      "bounds": {
+        "x": 485,
+        "y": 433,
+        "w": 135,
+        "h": 50
+      }
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "mouth cavity",
+      "group": "face",
+      "zIndex": 7,
+      "pivot": [
+        553,
+        452
+      ],
+      "meshCols": 16,
+      "meshRows": 9,
+      "src": "parts/mouth_cavity.png",
+      "bounds": {
+        "x": 483,
+        "y": 422,
+        "w": 140,
+        "h": 91
+      }
+    },
+    {
+      "id": "hair_bangs",
+      "name": "hair bangs",
+      "group": "hair",
+      "zIndex": 8,
+      "pivot": [
+        542,
+        137
+      ],
+      "meshCols": 24,
+      "meshRows": 17,
+      "src": "parts/hair_bangs.png",
+      "bounds": {
+        "x": 168,
+        "y": 0,
+        "w": 769,
+        "h": 327
+      }
+    }
+  ]
+}
