@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "name": {
+    "en": "My VTuber"
+  },
+  "description": "Custom photo VTuber character",
+  "license": "All Rights Reserved",
+  "characters": [
+    {
+      "id": "my-vtuber",
+      "pack": "characters/my-vtuber/pack.json"
+    }
+  ]
+}
